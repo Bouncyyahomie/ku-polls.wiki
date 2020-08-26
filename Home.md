@@ -1,3 +1,4 @@
 # KU-Polls Application WIKI
 
-[[Vision Statement]]
+- [[Vision Statement]]
+- [[Requirements]]
