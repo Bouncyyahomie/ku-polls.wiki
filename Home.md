@@ -1,1 +1,1 @@
-##-KU-Polls Application WIKI
+# KU-Polls Application WIKI
