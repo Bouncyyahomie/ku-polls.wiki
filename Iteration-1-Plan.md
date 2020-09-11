@@ -12,9 +12,9 @@ The application can accurately count the number of votes for each poll and can s
 
 ## Acceptance Criteria
 1.Application can run,display list of polls,can see and vote available polls.
-2.Application passes all unit tests.
-3.Application has some CSS styling and text is easy to read.
-4.All code committed to Github on iteration1 branch and merged into master.
+2.Application passes all unit tests.  
+3.Application has some CSS styling and text is easy to read.  
+4.All code committed to Github on iteration1 branch and merged into master.  
 
 ## Retrospective and TA Suggestions
 to be added.
