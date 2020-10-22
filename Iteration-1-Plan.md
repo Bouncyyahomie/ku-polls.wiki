@@ -1,5 +1,5 @@
 ## Iteration 1 Plan
-**Goal**: Users can see and vote the available polls. 
+**Goal**: Users can see and vote in the available polls. 
 The application can accurately count the number of votes for each poll and can see the results of the vote for each poll.
 
 ## Features
@@ -11,7 +11,7 @@ The application can accurately count the number of votes for each poll and can s
 6. Poll questions are created using the admin interface (no custom interface yet).
 
 ## Acceptance Criteria
-1. Application can run,display list of polls,can see and vote available polls.  
+1. Application can run, display a list of polls, and vote available polls.  
 2. Application passes all unit tests.  
 3. Application has some CSS styling and text is easy to read.  
 4. All code committed to Github on iteration1 branch and merged into master.  
