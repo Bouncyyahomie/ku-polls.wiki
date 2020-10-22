@@ -1,6 +1,6 @@
 # KU-Polls Application WIKI
 
-- [[Vision Statement]]
-- [[Requirements]]
+[[Vision Statement]]
+[[Requirements]]
 - [[Iteration 1 Plan]]
 - [[Iteration 2 Plan]]
